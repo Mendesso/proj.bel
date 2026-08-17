@@ -1,0 +1,32 @@
+body {
+    margin: 4px;
+}
+
+
+nav a {
+    display: inline-block;
+    width: 100px;
+    height: 40px;
+    border: 2px solid #333;
+    text-align: center;
+    line-height: 40px;
+    margin-right: 4px;
+}
+
+.Projeto {
+    display: inline-block;
+    width: 200px;
+    height: 150px;
+    border: 2px solid #333;
+    margin-right: 4px;
+}
+
+span {
+    border: 1px solid black;
+}
+
+p:last-of-type {
+    border: 2px solid #333;
+    height: 50px;
+    padding: 0;
+}
